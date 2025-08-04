@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node
+node_modules/
+
+# Docker volumes
+postgres_data/
+
+# VSCode settings (optional)
+.vscode/
